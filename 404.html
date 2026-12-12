@@ -10,7 +10,7 @@
   gtag('config', 'G-3Q2G39E6DE');
 </script>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Wesley de Sousa Teles | Operador de Abastecimento — Currículo</title>
 <meta name="description" content="Wesley de Sousa Teles — Operador de Abastecimento na Ferguminas Siderurgia, em Pará de Minas, MG. Experiência em siderurgia, indústria de alimentos, segurança patrimonial e quase 6 anos no varejo de tecnologia.">
 <meta name="author" content="Wesley de Sousa Teles">
@@ -188,25 +188,132 @@ footer.site a{font-weight:600}
   *, *::before, *::after{animation:none!important; transition:none!important}
   .js .reveal{opacity:1; transform:none}
 }
+
+/* ===== v3: mobile-first de verdade ===== */
+html,body{overflow-x:clip}
+img,svg{max-width:100%}
+.print-header{display:none}
+@media (max-width:700px){
+  body{font-size:1rem; line-height:1.6; -webkit-text-size-adjust:100%}
+  .wrap{padding:0 1rem}
+  /* Topbar: marca + tema numa linha, nav rolável em pílulas abaixo */
+  header.site{position:sticky; top:0; z-index:20; box-shadow:0 2px 14px rgba(11,31,75,.10)}
+  .topbar{display:grid; grid-template-columns:1fr auto; align-items:center; gap:.55rem .75rem; padding:.65rem 0 .6rem}
+  .brand{font-size:1.08rem; padding:.35rem 0}
+  .theme-btn{min-height:44px; padding:.5rem .8rem; font-size:.85rem; white-space:nowrap}
+  nav[aria-label="Navegação principal"]{grid-column:1 / -1; overflow-x:auto; scrollbar-width:none; -webkit-overflow-scrolling:touch; margin:0 -1rem; padding:0 1rem}
+  nav[aria-label="Navegação principal"]::-webkit-scrollbar{display:none}
+  nav[aria-label="Navegação principal"] ul{flex-wrap:nowrap; gap:.45rem; width:max-content}
+  nav[aria-label="Navegação principal"] a{display:inline-flex; align-items:center; min-height:44px; padding:.45rem .9rem; background:var(--chip); border:1px solid var(--line); border-radius:999px; font-size:.94rem}
+  /* Hero compacto e bonito */
+  .hero{padding:1.9rem 0 1.6rem; border-radius:0 0 22px 22px}
+  .hero .eyebrow{font-size:.76rem}
+  h1{font-size:clamp(1.95rem,9.5vw,2.5rem); margin:.3rem 0 .35rem}
+  .role{font-size:1.08rem; line-height:1.35}
+  .meta{font-size:.96rem; margin-bottom:.7rem}
+  .lead{font-size:1.04rem; line-height:1.58; margin:.4rem 0 1rem}
+  /* Ações: grade 2x2, alvos de toque grandes */
+  .actions{display:grid; grid-template-columns:1fr 1fr; gap:.6rem; margin:1rem 0 .25rem}
+  .actions .btn{display:flex; align-items:center; justify-content:center; text-align:center; min-height:52px; padding:.7rem .6rem; font-size:.98rem; font-family:inherit; cursor:pointer}
+  /* Fatos: 2 colunas + terceiro em largura total */
+  .facts{display:grid; grid-template-columns:1fr 1fr; gap:.6rem; margin-top:1.1rem}
+  .facts li{flex:none; padding:.75rem .85rem}
+  .facts li:last-child{grid-column:1 / -1}
+  .facts strong{font-size:1.08rem}
+  .facts span{font-size:.86rem; line-height:1.4; display:block; margin-top:.15rem}
+  .note{font-size:.84rem}
+  /* Seções e títulos */
+  section{padding:1.8rem 0 0}
+  main{padding-bottom:2.25rem}
+  h2{font-size:1.38rem}
+  h3{font-size:1.06rem; line-height:1.35}
+  .eyebrow{font-size:.78rem}
+  .section-intro{margin-bottom:1.1rem}
+  /* Cartões de experiência */
+  .job{padding:1rem}
+  .job summary{min-height:48px}
+  .job-head{display:block; padding-right:2.2rem; position:relative}
+  .period{display:block; margin-top:.2rem; font-size:.94rem}
+  .current{margin-left:.35rem; font-size:.72rem}
+  .expand-hint{display:flex; align-items:center; gap:.45rem; min-height:44px; margin-top:.15rem}
+  .chevron{width:1.9rem; height:1.9rem; font-size:1rem}
+  .company{font-size:.95rem}
+  .result{padding:.65rem .8rem; font-size:.96rem}
+  .job ul{padding-left:1.15rem}
+  .job ul li{margin:.4rem 0}
+  /* Habilidades / formação */
+  .skill-card,.edu li{padding:1rem}
+  .chips{gap:.45rem}
+  .chips li{padding:.45rem .75rem; font-size:.9rem}
+  /* Contato: tudo tocável e em largura total */
+  .contact-card{padding:1.25rem 1.1rem; border-radius:18px}
+  .contact-list{gap:.55rem}
+  .contact-list li{display:flex}
+  .contact-list a{display:flex; align-items:center; min-height:52px; width:100%; padding:.6rem .8rem; border:1px solid rgba(255,255,255,.35); border-radius:12px; background:rgba(255,255,255,.07); overflow-wrap:anywhere; font-size:.96rem}
+  .contact-list .btn{justify-content:center; font-size:1.02rem}
+  .contact-list li:last-child{align-items:center; min-height:44px; padding:.4rem .2rem; font-weight:600}
+  .contact-card .actions{grid-template-columns:1fr}
+  /* Rodapé */
+  footer.site{padding:1.5rem 0 calc(1.5rem + env(safe-area-inset-bottom))}
+  footer.site ul{gap:.4rem}
+  footer.site a{display:inline-flex; align-items:center; min-height:44px; padding:.45rem .85rem; background:var(--chip); border:1px solid var(--line); border-radius:999px}
+}
+@media (max-width:380px){
+  .actions{grid-template-columns:1fr}
+  .facts{grid-template-columns:1fr}
+  .facts li:last-child{grid-column:auto}
+  .theme-btn{font-size:.8rem; padding:.5rem .65rem}
+}
+/* ===== v3: impressão — currículo enxuto, meta 1 página A4 ===== */
+@page{size:A4; margin:11mm 12mm}
 @media print{
-  .skip-link, header.site, .actions, .theme-btn, footer.site, .contact-card .actions{display:none!important}
-  body{background:#fff; color:#000; font-size:11pt; line-height:1.45}
+  *{-webkit-print-color-adjust:exact; print-color-adjust:exact}
+  .skip-link, header.site, .hero, footer.site, .theme-btn, .actions,
+  .note, .section-intro, .expand-hint, .chevron, #contato, noscript{display:none!important}
+  html,body{background:#fff!important}
+  body{color:#16283c; font-size:9.55pt; line-height:1.38}
   .wrap{max-width:none; padding:0}
-  section{padding:1rem 0 0}
-  h1{font-size:24pt} h2{font-size:14pt}
-  .hero{background:#fff; color:#000; padding:0; border-radius:0}
-  .hero::before, .contact-card::before{display:none}
-  .hero h1, .hero .role, .hero .lead, .hero .meta, .hero .meta strong, .hero .facts strong, .hero .facts span, .hero .note{color:#000; -webkit-text-fill-color:#000}
-  .hero .eyebrow{color:#000}
-  .hero .facts li{background:#fff; border:1px solid #999}
-  .grad-title, .facts strong, .brand span{background:none; -webkit-text-fill-color:#000; color:#000}
-  .facts li, .skill-card, .edu li, .job{border:1px solid #999; break-inside:avoid; box-shadow:none; transform:none}
-  .contact-card{background:#fff; color:#000; border:1px solid #999; padding:1rem}
-  .contact-card h2, .contact-card p, .contact-card a{color:#000}
-  a{color:#000; text-decoration:none}
-  .result{background:#fff; border-left-color:#000}
+  main{padding:0}
+  a{color:#123f7a; text-decoration:none}
+  /* Cabeçalho próprio de impressão */
+  .print-header{display:block; border-bottom:2.5pt solid #123f7a; padding-bottom:6pt; margin-bottom:7pt; position:relative}
+  .print-header::after{content:""; position:absolute; left:0; bottom:-2.5pt; width:38mm; height:2.5pt; background:#f59e0b}
+  .print-header h1{font-size:20pt; line-height:1.05; margin:0; color:#0b1f4b; letter-spacing:-.01em}
+  .print-header .p-role{font-size:11.5pt; font-weight:700; color:#0e7490; margin:2pt 0 4pt}
+  .print-header .p-contact{font-size:9.3pt; color:#33475e; margin:0}
+  .print-header .p-contact strong{color:#16283c}
+  /* Seções */
+  section{padding:6pt 0 0}
+  .eyebrow{display:none}
+  h2{font-size:12pt; color:#0b1f4b; margin:0 0 4pt; padding-bottom:2.5pt; border-bottom:.7pt solid #c3d2e0; text-transform:uppercase; letter-spacing:.05em}
+  .grad-title{background:none!important; -webkit-text-fill-color:#0b1f4b; color:#0b1f4b}
+  h3{font-size:10.3pt; color:#16283c}
+  p{margin:0 0 4pt}
+  #sobre p{color:#26394f}
+  /* Experiência */
+  .timeline > li{margin-bottom:5pt}
+  .job{background:#fff; border:none; border-left:2pt solid #0e7490; border-radius:0; padding:1pt 0 1pt 8pt; box-shadow:none; transform:none; break-inside:avoid}
+  .job summary{cursor:default}
+  details.job::details-content{content-visibility:visible}
+  .job-head{display:flex; justify-content:space-between; align-items:baseline; gap:10pt}
+  .period{color:#92400e; font-size:9.3pt; white-space:nowrap}
+  .current{background:#123f7a; color:#fff; font-size:7pt; padding:1pt 5pt; margin-left:4pt}
+  .company{color:#43586d; font-size:9.5pt; font-weight:600; margin:0 0 2pt}
+  .result{display:none}
+  .job ul{margin:0; padding-left:11pt; color:#26394f}
+  .job ul li{margin:1pt 0}
+  /* Habilidades em linha, sem caixas */
+  .skills{grid-template-columns:1fr 1fr; gap:10pt}
+  .skill-card{background:#fff; border:none; padding:0; box-shadow:none; transform:none; break-inside:avoid}
+  .skill-card h3{font-size:9.8pt; color:#0e7490; margin-bottom:2pt}
+  .chips{display:block; margin:0}
+  .chips li{display:inline; background:none; border:none; padding:0; font-size:9.3pt; font-weight:400; color:#26394f}
+  .chips li + li::before{content:" · "; color:#92400e; font-weight:700}
+  /* Formação em 2 colunas */
+  .edu{grid-template-columns:1fr 1fr; gap:10pt}
+  .edu li{background:#fff; border:none; padding:0; box-shadow:none; transform:none; break-inside:avoid}
+  .edu p{color:#43586d; margin:0; font-size:9.5pt}
   .reveal{opacity:1!important; transform:none!important}
-  .current, .chevron{background:#000; color:#fff}
 }
 </style>
 <script>
@@ -239,6 +346,12 @@ footer.site a{font-weight:600}
 </header>
 
 <main id="conteudo">
+  <div class="print-header" aria-hidden="true">
+      <h1>Wesley de Sousa Teles</h1>
+      <p class="p-role">Operador de Abastecimento &middot; Ferguminas Siderurgia</p>
+      <p class="p-contact"><strong>Pará de Minas, MG</strong> &middot; WhatsApp <strong>(37) 98411-7230</strong> &middot; wesleysousatelesoficial@gmail.com<br>
+      wesleytelesoficial.com.br &middot; linkedin.com/in/wesleytelesoficial</p>
+    </div>
   <!-- HERO -->
   <section class="hero" id="inicio" aria-labelledby="titulo-principal">
     <div class="wrap">
